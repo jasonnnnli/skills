@@ -1,0 +1,6 @@
+interface:
+  display_name: "Context Title Preflight"
+  short_description: "Review context and rename chats"
+  default_prompt: "Use $context-title-preflight to review the current context and give this chat a clearer title."
+policy:
+  allow_implicit_invocation: true
